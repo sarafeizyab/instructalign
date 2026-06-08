@@ -1,0 +1,49 @@
+model:
+  model_name_or_path: mistralai/Mistral-7B-Instruct-v0.3
+  tokenizer_name_or_path: null
+  trust_remote_code: false
+  use_fast_tokenizer: true
+quantization:
+  load_in_4bit: true
+  quant_type: nf4
+  compute_dtype: bfloat16
+  use_double_quant: true
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  bias: none
+  task_type: CAUSAL_LM
+  target_modules:
+  - q_proj
+  - k_proj
+  - v_proj
+  - o_proj
+data:
+  train_file: artifacts/data/sft_final/train.jsonl
+  validation_file: artifacts/data/sft_final/validation.jsonl
+  text_template: alpaca
+  max_seq_length: 512
+  packing: false
+  append_eos_token: true
+training:
+  output_dir: artifacts/models/mistral_sft_lora
+  num_train_epochs: 3.0
+  learning_rate: 0.0002
+  lr_scheduler_type: cosine
+  warmup_steps: 100
+  per_device_train_batch_size: 4
+  per_device_eval_batch_size: 4
+  gradient_accumulation_steps: 4
+  gradient_checkpointing: true
+  max_grad_norm: 0.3
+  weight_decay: 0.0
+  optim: paged_adamw_8bit
+  logging_steps: 10
+  eval_steps: 100
+  save_steps: 250
+  save_total_limit: 3
+  seed: 42
+  report_to: none
+  wandb_project: instructalign
+  run_name: mistral-7b-sciq-qlora-sft

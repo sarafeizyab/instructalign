@@ -1,0 +1,4 @@
+# Day 1 data pipeline dependencies.
+click<8.2
+datasets>=2.19.0
+pytest>=8.0.0

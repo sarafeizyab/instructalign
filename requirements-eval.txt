@@ -1,0 +1,7 @@
+-r requirements.txt
+
+# Optional semantic metric used by evaluation.metrics.compute_bertscore.
+bert-score>=0.3.13
+
+# Optional LLM-as-judge provider used by evaluation.judge.
+openai>=1.99.0

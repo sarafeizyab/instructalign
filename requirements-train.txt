@@ -1,0 +1,10 @@
+-r requirements.txt
+
+# GPU fine-tuning stack. Use Python 3.11 for best binary compatibility.
+accelerate>=1.0.0
+bitsandbytes>=0.45.0
+peft>=0.14.0
+torch>=2.4.0
+transformers>=4.49.0
+trl>=0.26.0
+wandb>=0.18.0

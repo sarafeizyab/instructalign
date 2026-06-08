@@ -1,0 +1,46 @@
+model:
+  base_model_name_or_path: mistralai/Mistral-7B-Instruct-v0.3
+  sft_adapter_path: artifacts/models/mistral_sft_lora
+  tokenizer_name_or_path: null
+  trust_remote_code: false
+  use_fast_tokenizer: true
+quantization:
+  load_in_4bit: true
+  quant_type: nf4
+  compute_dtype: bfloat16
+  use_double_quant: true
+data:
+  train_file: artifacts/data/dpo_distractor/train.jsonl
+  validation_file: artifacts/data/dpo_distractor/validation.jsonl
+  max_length: 768
+  truncation_mode: keep_start
+  precompute_ref_log_probs: false
+training:
+  output_dir: artifacts/models/mistral_sft_dpo_lora
+  num_train_epochs: 1.0
+  learning_rate: 5.0e-05
+  lr_scheduler_type: cosine
+  warmup_steps: 50
+  per_device_train_batch_size: 2
+  per_device_eval_batch_size: 2
+  gradient_accumulation_steps: 8
+  gradient_checkpointing: true
+  max_grad_norm: 0.3
+  weight_decay: 0.0
+  optim: paged_adamw_8bit
+  logging_steps: 10
+  eval_steps: 100
+  save_steps: 250
+  save_total_limit: 3
+  seed: 42
+  report_to: none
+  wandb_project: instructalign
+  run_name: mistral-7b-sciq-qlora-dpo
+objective:
+  beta: 0.1
+  loss_type:
+  - sigmoid
+  label_smoothing: 0.0
+  disable_dropout: true
+  reference_free: false
+  sync_ref_model: false
