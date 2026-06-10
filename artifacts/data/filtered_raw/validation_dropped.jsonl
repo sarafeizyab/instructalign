@@ -1,0 +1,15 @@
+{"question": "Vertebrates evolved from primitive forms of which creature?", "reasons": ["duplicate_question_across_splits"], "source_index": 54, "split": "validation"}
+{"question": "The end of a pine tree branch bears the male cones that produce what?", "reasons": ["duplicate_question_across_splits"], "source_index": 114, "split": "validation"}
+{"question": "What is the process by which plants and animals increase in size?", "reasons": ["duplicate_question_across_splits"], "source_index": 230, "split": "validation"}
+{"question": "The north end of a compass needle points toward which of earth's magnetic poles?", "reasons": ["duplicate_distractors"], "source_index": 332, "split": "validation"}
+{"question": "Bases turn red litmus paper which color?", "reasons": ["duplicate_distractors"], "source_index": 479, "split": "validation"}
+{"question": "What is the three-dimensional structure of a single polypeptide called?", "reasons": ["duplicate_distractors"], "source_index": 545, "split": "validation"}
+{"question": "What does urine leave the body through?", "reasons": ["duplicate_question_across_splits"], "source_index": 580, "split": "validation"}
+{"question": "What is a type of plant tissue consisting of undifferentiated cells that can continue to divide and differentiate?", "reasons": ["duplicate_question_across_splits"], "source_index": 602, "split": "validation"}
+{"question": "What is the process in which cells make proteins called?", "reasons": ["duplicate_question_across_splits"], "source_index": 683, "split": "validation"}
+{"question": "What forms a barrier between the cytoplasm and the environment outside the cell?", "reasons": ["duplicate_question_across_splits"], "source_index": 767, "split": "validation"}
+{"question": "What is the most important element to life?", "reasons": ["duplicate_question_across_splits"], "source_index": 783, "split": "validation"}
+{"question": "What is the simplest life cycle?", "reasons": ["duplicate_question_across_splits"], "source_index": 807, "split": "validation"}
+{"question": "What is defined as the ability to cause changes in matter?", "reasons": ["duplicate_question_across_splits"], "source_index": 904, "split": "validation"}
+{"question": "What is the main element in organic compounds?", "reasons": ["duplicate_question_across_splits"], "source_index": 912, "split": "validation"}
+{"question": "What term is defined as the preserved remains or traces of organisms that lived during earlier ages?", "reasons": ["duplicate_question_across_splits"], "source_index": 922, "split": "validation"}

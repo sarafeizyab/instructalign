@@ -1,0 +1,11 @@
+{
+  "candidate_records": 100,
+  "input_records": 11573,
+  "rejected_source": "distractor",
+  "skip_reasons": {},
+  "skipped_records": 0,
+  "source_split": "train",
+  "total_pairs": 100,
+  "train_pairs": 95,
+  "validation_pairs": 5
+}

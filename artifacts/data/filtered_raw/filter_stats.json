@@ -1,0 +1,37 @@
+{
+  "test": {
+    "drop_reasons": {
+      "answer_repeated_as_distractor": 2,
+      "duplicate_distractors": 7,
+      "duplicate_question_across_splits": 7
+    },
+    "dropped_rows": 16,
+    "kept_fraction": 0.984,
+    "kept_rows": 984,
+    "split": "test",
+    "total_rows": 1000
+  },
+  "train": {
+    "drop_reasons": {
+      "answer_repeated_as_distractor": 14,
+      "duplicate_distractors": 22,
+      "duplicate_question_within_split": 70
+    },
+    "dropped_rows": 106,
+    "kept_fraction": 0.9909,
+    "kept_rows": 11573,
+    "split": "train",
+    "total_rows": 11679
+  },
+  "validation": {
+    "drop_reasons": {
+      "duplicate_distractors": 3,
+      "duplicate_question_across_splits": 12
+    },
+    "dropped_rows": 15,
+    "kept_fraction": 0.985,
+    "kept_rows": 985,
+    "split": "validation",
+    "total_rows": 1000
+  }
+}

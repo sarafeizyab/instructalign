@@ -1,0 +1,115 @@
+{
+  "dataset_name": "allenai/sciq",
+  "output_root": "artifacts/data",
+  "scan_limit": null,
+  "steps": [
+    {
+      "artifacts": {
+        "raw_summary": "artifacts/data/raw_sciq_summary.json"
+      },
+      "name": "load_and_inspect",
+      "seconds": 4.56,
+      "summary": {
+        "cross_split_question_overlaps": {
+          "train__test": 7,
+          "train__validation": 12,
+          "validation__test": 0
+        },
+        "split_rows": {
+          "test": 1000,
+          "train": 11679,
+          "validation": 1000
+        }
+      }
+    },
+    {
+      "artifacts": {
+        "stats": "artifacts/data/filtered_raw/filter_stats.json",
+        "test_dropped": "artifacts/data/filtered_raw/test_dropped.jsonl",
+        "test_records": "artifacts/data/filtered_raw/test.jsonl",
+        "train_dropped": "artifacts/data/filtered_raw/train_dropped.jsonl",
+        "train_records": "artifacts/data/filtered_raw/train.jsonl",
+        "validation_dropped": "artifacts/data/filtered_raw/validation_dropped.jsonl",
+        "validation_records": "artifacts/data/filtered_raw/validation.jsonl"
+      },
+      "name": "filter",
+      "seconds": 1.57,
+      "summary": {
+        "test": {
+          "drop_reasons": {
+            "answer_repeated_as_distractor": 2,
+            "duplicate_distractors": 7,
+            "duplicate_question_across_splits": 7
+          },
+          "dropped_rows": 16,
+          "kept_rows": 984
+        },
+        "train": {
+          "drop_reasons": {
+            "answer_repeated_as_distractor": 14,
+            "duplicate_distractors": 22,
+            "duplicate_question_within_split": 70
+          },
+          "dropped_rows": 106,
+          "kept_rows": 11573
+        },
+        "validation": {
+          "drop_reasons": {
+            "duplicate_distractors": 3,
+            "duplicate_question_across_splits": 12
+          },
+          "dropped_rows": 15,
+          "kept_rows": 985
+        }
+      }
+    },
+    {
+      "artifacts": {
+        "output_dir": "artifacts/data/sft_alpaca",
+        "stats": "artifacts/data/sft_alpaca/format_stats.json"
+      },
+      "name": "format",
+      "seconds": 1.19,
+      "summary": {
+        "test": {
+          "average_input_chars": 486.2,
+          "average_output_chars": 83.15,
+          "formatted_records": 984,
+          "records_with_context": 873
+        },
+        "train": {
+          "average_input_chars": 478.9,
+          "average_output_chars": 83.94,
+          "formatted_records": 11573,
+          "records_with_context": 10381
+        },
+        "validation": {
+          "average_input_chars": 478.18,
+          "average_output_chars": 85.51,
+          "formatted_records": 985,
+          "records_with_context": 873
+        }
+      }
+    },
+    {
+      "artifacts": {
+        "manifest": "artifacts/data/sft_final/split_manifest.json",
+        "output_dir": "artifacts/data/sft_final"
+      },
+      "name": "split",
+      "seconds": 0.66,
+      "summary": {
+        "cross_split_question_overlaps": {
+          "train__test": 0,
+          "train__validation": 0,
+          "validation__test": 0
+        },
+        "split_rows": {
+          "test": 984,
+          "train": 11573,
+          "validation": 985
+        }
+      }
+    }
+  ]
+}

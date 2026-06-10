@@ -1,0 +1,53 @@
+[
+  {
+    "aggregate": {
+      "average_answer_chars": 10.55,
+      "average_answer_tokens": 1.4,
+      "bertscore_f1": null,
+      "exact_match": 0.0,
+      "hallucination_rate": 0.9,
+      "median_answer_tokens": 1.0,
+      "num_examples": 20,
+      "refusal_rate": 0.0,
+      "rouge_l": 0.1167,
+      "token_f1": 0.1167
+    },
+    "metric_report_path": "artifacts/evaluation/harness_dry_run/metrics_base_mock.json",
+    "model_name": "Base Mock",
+    "predictions_path": "artifacts/evaluation/harness_dry_run/predictions_base_mock.jsonl"
+  },
+  {
+    "aggregate": {
+      "average_answer_chars": 94.2,
+      "average_answer_tokens": 14.2,
+      "bertscore_f1": null,
+      "exact_match": 1.0,
+      "hallucination_rate": 0.0,
+      "median_answer_tokens": 12.5,
+      "num_examples": 20,
+      "refusal_rate": 0.0,
+      "rouge_l": 1.0,
+      "token_f1": 1.0
+    },
+    "metric_report_path": "artifacts/evaluation/harness_dry_run/metrics_sft_mock.json",
+    "model_name": "SFT Mock",
+    "predictions_path": "artifacts/evaluation/harness_dry_run/predictions_sft_mock.jsonl"
+  },
+  {
+    "aggregate": {
+      "average_answer_chars": 10.75,
+      "average_answer_tokens": 1.5,
+      "bertscore_f1": null,
+      "exact_match": 1.0,
+      "hallucination_rate": 0.0,
+      "median_answer_tokens": 1.0,
+      "num_examples": 20,
+      "refusal_rate": 0.0,
+      "rouge_l": 1.0,
+      "token_f1": 1.0
+    },
+    "metric_report_path": "artifacts/evaluation/harness_dry_run/metrics_sft_dpo_mock.json",
+    "model_name": "SFT + DPO Mock",
+    "predictions_path": "artifacts/evaluation/harness_dry_run/predictions_sft_dpo_mock.jsonl"
+  }
+]

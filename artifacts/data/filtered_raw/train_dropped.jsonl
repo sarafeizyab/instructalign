@@ -1,0 +1,106 @@
+{"question": "What type of pressure is the pressure exerted by gas particles in earth’s atmosphere as those particles collide with objects?", "reasons": ["duplicate_distractors"], "source_index": 161, "split": "train"}
+{"question": "Saturn is made mostly of helium and what else?", "reasons": ["answer_repeated_as_distractor"], "source_index": 272, "split": "train"}
+{"question": "Muscles that position the pectoral girdle are located either on the anterior thorax or on this?", "reasons": ["answer_repeated_as_distractor"], "source_index": 279, "split": "train"}
+{"question": "What is the first digestive organ that food enters?", "reasons": ["duplicate_question_within_split"], "source_index": 999, "split": "train"}
+{"question": "When a seed is produced by apomixis, the embryo develops without what?", "reasons": ["duplicate_distractors"], "source_index": 1353, "split": "train"}
+{"question": "What is the process called in which nutrients pass into the bloodstream?", "reasons": ["duplicate_distractors"], "source_index": 1391, "split": "train"}
+{"question": "What property are alkali metals at room temperature?", "reasons": ["answer_repeated_as_distractor"], "source_index": 1481, "split": "train"}
+{"question": "What kind of compounds are named for their positive metal ion first, followed by their negative nonmetal ion?", "reasons": ["duplicate_distractors"], "source_index": 1498, "split": "train"}
+{"question": "The process where eroded material is dropped somewhere is called?", "reasons": ["duplicate_distractors"], "source_index": 1828, "split": "train"}
+{"question": "Somatic, autonomic, and enteric structures are part of what system?", "reasons": ["duplicate_distractors"], "source_index": 1906, "split": "train"}
+{"question": "What are used to balance chemical equations?", "reasons": ["duplicate_question_within_split"], "source_index": 2150, "split": "train"}
+{"question": "What type of energy does chemosynthesis use to make food?", "reasons": ["answer_repeated_as_distractor"], "source_index": 2175, "split": "train"}
+{"question": "How many pathways do plants have for carbon fixation?", "reasons": ["duplicate_question_within_split"], "source_index": 2697, "split": "train"}
+{"question": "Because the fields that make up an electromagnetic wave are at right angles to each other and to the direction that the wave travels, an electromagnetic wave is considered what?", "reasons": ["answer_repeated_as_distractor"], "source_index": 2707, "split": "train"}
+{"question": "Melting ice cubes and freezing water are examples of change of what?", "reasons": ["duplicate_distractors"], "source_index": 2719, "split": "train"}
+{"question": "What is the largest artery in the body called?", "reasons": ["duplicate_question_within_split"], "source_index": 3018, "split": "train"}
+{"question": "What two planets is the asteroid belt found between?", "reasons": ["duplicate_question_within_split"], "source_index": 3040, "split": "train"}
+{"question": "What causes continents to drift closer to the poles or the equator?", "reasons": ["duplicate_question_within_split"], "source_index": 3119, "split": "train"}
+{"question": "How many vertebrae make up the human vertebral column?", "reasons": ["duplicate_distractors"], "source_index": 3174, "split": "train"}
+{"question": "What is produced when sulfur and oxygen combine?", "reasons": ["duplicate_question_within_split"], "source_index": 3214, "split": "train"}
+{"question": "What is the first stage of cellular respiration?", "reasons": ["duplicate_question_within_split"], "source_index": 3382, "split": "train"}
+{"question": "Where does digestion begin?", "reasons": ["duplicate_question_within_split"], "source_index": 3593, "split": "train"}
+{"question": "What is water falling from the sky called?", "reasons": ["duplicate_question_within_split"], "source_index": 3605, "split": "train"}
+{"question": "The anterior half of the foot is formed by the five what type of bones?", "reasons": ["duplicate_distractors"], "source_index": 3610, "split": "train"}
+{"question": "What type of matter transmits light without scattering it?", "reasons": ["duplicate_question_within_split"], "source_index": 3627, "split": "train"}
+{"question": "What are colonies of cells stuck to a surface called?", "reasons": ["duplicate_distractors"], "source_index": 3656, "split": "train"}
+{"question": "What type of behavior occurs naturally in all animals of a given species?", "reasons": ["duplicate_question_within_split"], "source_index": 3840, "split": "train"}
+{"question": "Batteries produce voltage through what type of reaction?", "reasons": ["duplicate_question_within_split"], "source_index": 3952, "split": "train"}
+{"question": "What is the most common type of cancer in adult males?", "reasons": ["duplicate_question_within_split"], "source_index": 4127, "split": "train"}
+{"question": "What is defined as a group of living and nonliving things and their environment?", "reasons": ["duplicate_distractors"], "source_index": 4398, "split": "train"}
+{"question": "How many bones fuse together to form the cranium?", "reasons": ["answer_repeated_as_distractor"], "source_index": 4795, "split": "train"}
+{"question": "How many pairs of chromosomes are there?", "reasons": ["duplicate_question_within_split"], "source_index": 4821, "split": "train"}
+{"question": "What organ packages nutrients absorbed by the digestive system; produces plasma proteins, clotting factors, and bile; and disposes of worn-out cell components and waste products?", "reasons": ["answer_repeated_as_distractor"], "source_index": 4997, "split": "train"}
+{"question": "An endocrine disease usually involves the secretion of too much or not enough of what?", "reasons": ["duplicate_question_within_split"], "source_index": 5147, "split": "train"}
+{"question": "What are the most numerous and diverse biochemical compounds?", "reasons": ["duplicate_question_within_split"], "source_index": 5164, "split": "train"}
+{"question": "What is the first part of the large intestine, where wastes enter from the small intestine?", "reasons": ["duplicate_question_within_split"], "source_index": 5205, "split": "train"}
+{"question": "What is the name of the relatively large gland in the neck that secretes thyroxin?", "reasons": ["answer_repeated_as_distractor"], "source_index": 5247, "split": "train"}
+{"question": "A decline in blood flow to what organs stimulates release of the enzyme renin, in turn stimulating the reabsorption of sodium and water?", "reasons": ["answer_repeated_as_distractor"], "source_index": 5387, "split": "train"}
+{"question": "Is sweat an exocrine or endocrine substance?", "reasons": ["answer_repeated_as_distractor"], "source_index": 5558, "split": "train"}
+{"question": "Maintaining a high metabolic rate takes a lot of what?", "reasons": ["duplicate_question_within_split"], "source_index": 6008, "split": "train"}
+{"question": "What is another term for nearsightedness?", "reasons": ["duplicate_question_within_split"], "source_index": 6262, "split": "train"}
+{"question": "What is the unit of evolution?", "reasons": ["duplicate_question_within_split"], "source_index": 6319, "split": "train"}
+{"question": "What is the distance north or south of the equator called?", "reasons": ["duplicate_question_within_split"], "source_index": 6325, "split": "train"}
+{"question": "Thermal, radiant, electrical, nuclear, and chemical are all types of what?", "reasons": ["duplicate_distractors"], "source_index": 6460, "split": "train"}
+{"question": "What plastid makes and stores other pigments?", "reasons": ["duplicate_distractors"], "source_index": 6495, "split": "train"}
+{"question": "What branch of biology focuses on heredity?", "reasons": ["duplicate_question_within_split"], "source_index": 6901, "split": "train"}
+{"question": "What are the properties of solutions called that depend only on the concentration of dissolved particles and not on their identity?", "reasons": ["duplicate_distractors"], "source_index": 6951, "split": "train"}
+{"question": "Alcohols can be oxidized to aldehydes or _______.", "reasons": ["duplicate_distractors"], "source_index": 7060, "split": "train"}
+{"question": "What property is defined as the magnitude or size of displacement between two positions?", "reasons": ["answer_repeated_as_distractor"], "source_index": 7174, "split": "train"}
+{"question": "Glycolysis oxidizes glucose to two molecules of pyruvate?", "reasons": ["duplicate_distractors"], "source_index": 7220, "split": "train"}
+{"question": "What forms when a glacier scrapes a large hole in the ground?", "reasons": ["duplicate_question_within_split"], "source_index": 7232, "split": "train"}
+{"question": "What is the functional unit of compact bone?", "reasons": ["duplicate_question_within_split"], "source_index": 7393, "split": "train"}
+{"question": "What does magma that cools underground form?", "reasons": ["duplicate_question_within_split"], "source_index": 7503, "split": "train"}
+{"question": "How do bacteria reproduce?", "reasons": ["duplicate_question_within_split"], "source_index": 7678, "split": "train"}
+{"question": "All chemical changes involve a transfer of what?", "reasons": ["duplicate_question_within_split"], "source_index": 7698, "split": "train"}
+{"question": "What do corals secrete that builds up to become a coral reef?", "reasons": ["duplicate_question_within_split"], "source_index": 7842, "split": "train"}
+{"question": "What is the most abundant element in the universe?", "reasons": ["duplicate_question_within_split"], "source_index": 7865, "split": "train"}
+{"question": "In vascular plants, the sporophyte generation is what?", "reasons": ["duplicate_question_within_split"], "source_index": 7945, "split": "train"}
+{"question": "What connects the fetus to the placenta?", "reasons": ["duplicate_question_within_split"], "source_index": 7971, "split": "train"}
+{"question": "All chemical changes involve a transfer of what?", "reasons": ["duplicate_question_within_split"], "source_index": 8001, "split": "train"}
+{"question": "What do voltmeters measure?", "reasons": ["duplicate_question_within_split"], "source_index": 8024, "split": "train"}
+{"question": "Animals that live in groups with other members of their species are called what?", "reasons": ["duplicate_question_within_split"], "source_index": 8030, "split": "train"}
+{"question": "What is pollution that enters water at just one point called?", "reasons": ["duplicate_distractors"], "source_index": 8098, "split": "train"}
+{"question": "Which part of the brain regulates the rate of breathing?", "reasons": ["answer_repeated_as_distractor"], "source_index": 8177, "split": "train"}
+{"question": "What are small organelles and are the site of protein synthesis called.", "reasons": ["duplicate_distractors"], "source_index": 8343, "split": "train"}
+{"question": "What is the basic unit of matter?", "reasons": ["duplicate_question_within_split"], "source_index": 8358, "split": "train"}
+{"question": "What is the layer above the troposphere?", "reasons": ["duplicate_question_within_split"], "source_index": 8568, "split": "train"}
+{"question": "What is an alpha particle with two protons and two neutrons called?", "reasons": ["duplicate_distractors"], "source_index": 8618, "split": "train"}
+{"question": "What branch of science is the study of matter and energy?", "reasons": ["duplicate_question_within_split"], "source_index": 8643, "split": "train"}
+{"question": "What is the term for a structure within the cytoplasm that performs a specific job in the cell?", "reasons": ["duplicate_question_within_split"], "source_index": 8717, "split": "train"}
+{"question": "What is the most common type of organic compound?", "reasons": ["duplicate_question_within_split"], "source_index": 8767, "split": "train"}
+{"question": "What is the diversity of living things called?", "reasons": ["duplicate_question_within_split"], "source_index": 8860, "split": "train"}
+{"question": "What is it called when plants release water vapor through their leaves?", "reasons": ["duplicate_question_within_split"], "source_index": 8936, "split": "train"}
+{"question": "What is the main function of the cardiovascular system?", "reasons": ["duplicate_question_within_split"], "source_index": 8975, "split": "train"}
+{"question": "What is the first stage of cellular respiration?", "reasons": ["duplicate_question_within_split"], "source_index": 9274, "split": "train"}
+{"question": "What is the main component of phytoplankton?", "reasons": ["duplicate_question_within_split"], "source_index": 9305, "split": "train"}
+{"question": "Where do polychaete worms live?", "reasons": ["duplicate_question_within_split"], "source_index": 9616, "split": "train"}
+{"question": "What do willow trees produce to kill bacteria?", "reasons": ["duplicate_question_within_split"], "source_index": 9785, "split": "train"}
+{"question": "What is a double membrane of the nucleus that encloses the genetic material?", "reasons": ["duplicate_question_within_split"], "source_index": 9817, "split": "train"}
+{"question": "What is defined as the amount of force acting on a given area?", "reasons": ["duplicate_question_within_split"], "source_index": 9909, "split": "train"}
+{"question": "Air quality is a measure of what in the air?", "reasons": ["duplicate_question_within_split"], "source_index": 9977, "split": "train"}
+{"question": "What are used to write nuclear equations for radioactive decay?", "reasons": ["duplicate_question_within_split"], "source_index": 10094, "split": "train"}
+{"question": "What are the tiny sacs in the lungs where gas exchange takes place?", "reasons": ["duplicate_question_within_split"], "source_index": 10102, "split": "train"}
+{"question": "What is the smallest aromatic hydrocarbon?", "reasons": ["duplicate_question_within_split"], "source_index": 10138, "split": "train"}
+{"question": "Aging occurs as cells lose their ability to do what?", "reasons": ["duplicate_question_within_split"], "source_index": 10140, "split": "train"}
+{"question": "What is the process by which plants make their own food?", "reasons": ["duplicate_question_within_split"], "source_index": 10168, "split": "train"}
+{"question": "What is the energy of motion called?", "reasons": ["duplicate_question_within_split"], "source_index": 10240, "split": "train"}
+{"question": "What is the process of generating electric current with a magnetic field?", "reasons": ["duplicate_question_within_split"], "source_index": 10394, "split": "train"}
+{"question": "Where are protons and neutrons located?", "reasons": ["duplicate_question_within_split"], "source_index": 10495, "split": "train"}
+{"question": "What occurs when a parent cell splits into two identical daughter cells of the same size?", "reasons": ["duplicate_question_within_split"], "source_index": 10632, "split": "train"}
+{"question": "What describes how close an estimate is to a known standard?", "reasons": ["duplicate_question_within_split"], "source_index": 10684, "split": "train"}
+{"question": "What keeps the earth orbiting the sun?", "reasons": ["duplicate_question_within_split"], "source_index": 10747, "split": "train"}
+{"question": "What is the final product of the calvin cycle?", "reasons": ["duplicate_question_within_split"], "source_index": 10764, "split": "train"}
+{"question": "What is the largest part of the brain?", "reasons": ["duplicate_question_within_split"], "source_index": 10786, "split": "train"}
+{"question": "Why does a large log burn relatively slowly compared to the same mass of wood in the form of small twigs?", "reasons": ["duplicate_distractors"], "source_index": 10853, "split": "train"}
+{"question": "Plants reduce nitrate back to what before incorporating the nitrogen into organic compounds:?", "reasons": ["duplicate_distractors"], "source_index": 10862, "split": "train"}
+{"question": "What is the largest organelle in a eukaryotic cell?", "reasons": ["duplicate_question_within_split"], "source_index": 10874, "split": "train"}
+{"question": "Shortening of muscle fibers is called what?`", "reasons": ["duplicate_distractors"], "source_index": 10943, "split": "train"}
+{"question": "What is the smallest unit of structure and function of all living organisms?", "reasons": ["duplicate_question_within_split"], "source_index": 10977, "split": "train"}
+{"question": "What is the first stage of cellular respiration?", "reasons": ["duplicate_question_within_split"], "source_index": 11005, "split": "train"}
+{"question": "Which is the fourth planet from the sun?", "reasons": ["answer_repeated_as_distractor"], "source_index": 11108, "split": "train"}
+{"question": "Carbonic acid can dissociate into hydrogen carbonate ions and what?", "reasons": ["answer_repeated_as_distractor"], "source_index": 11116, "split": "train"}
+{"question": "How many sperm does it take to fertilize an egg?", "reasons": ["duplicate_question_within_split"], "source_index": 11222, "split": "train"}
+{"question": "Aquatic biomes in the ocean are called what?", "reasons": ["duplicate_question_within_split"], "source_index": 11445, "split": "train"}
+{"question": "What is the name of the stage of life when a child becomes sexually mature?", "reasons": ["duplicate_question_within_split"], "source_index": 11640, "split": "train"}
+{"question": "Ectotherms undergo a variety of changes at the cellular level to acclimatize to shifts in what?", "reasons": ["duplicate_question_within_split"], "source_index": 11651, "split": "train"}

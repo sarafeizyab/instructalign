@@ -1,0 +1,16 @@
+{"question": "What are the two most common silicates?", "reasons": ["duplicate_question_across_splits"], "source_index": 18, "split": "test"}
+{"question": "Solute potential is also called osmotic potential because solutes affect the direction of what?", "reasons": ["duplicate_distractors"], "source_index": 67, "split": "test"}
+{"question": "What is a fiber that is found only in mammals?", "reasons": ["duplicate_distractors"], "source_index": 124, "split": "test"}
+{"question": "What forms when nitrogen and oxygen combine at high temperatures?", "reasons": ["duplicate_question_across_splits"], "source_index": 142, "split": "test"}
+{"question": "What makes up the dense outer layer of bones?", "reasons": ["duplicate_question_across_splits"], "source_index": 239, "split": "test"}
+{"question": "The components of a mixture keep their own identity when they combine, so they retain what type of properties, such as boiling point and ability to dissolve?", "reasons": ["duplicate_distractors"], "source_index": 318, "split": "test"}
+{"question": "A vector is an organism that carries what disease-causing microorganisms from one person or animal to another?", "reasons": ["duplicate_distractors"], "source_index": 469, "split": "test"}
+{"question": "What term is used to describe the development of new technology?", "reasons": ["duplicate_question_across_splits"], "source_index": 486, "split": "test"}
+{"question": "What is the measurement of something along it's greatest dimension called?", "reasons": ["duplicate_distractors"], "source_index": 526, "split": "test"}
+{"question": "What are catalysts in living things called?", "reasons": ["duplicate_distractors"], "source_index": 659, "split": "test"}
+{"question": "What type of energy is produced when two objects move together?", "reasons": ["duplicate_question_across_splits"], "source_index": 686, "split": "test"}
+{"question": "Where does most of the earth's energy come from?", "reasons": ["duplicate_question_across_splits"], "source_index": 693, "split": "test"}
+{"question": "When liquid water changes to water vapor it is called?", "reasons": ["answer_repeated_as_distractor"], "source_index": 718, "split": "test"}
+{"question": "What is the most important source of electromagnetic waves on earth?", "reasons": ["duplicate_question_across_splits"], "source_index": 810, "split": "test"}
+{"question": "How many types of basic sensory receptors are there?", "reasons": ["answer_repeated_as_distractor"], "source_index": 884, "split": "test"}
+{"question": "Small nonprotein, water-soluble molecules or ions called second messengers often play a role in what kind of pathways?", "reasons": ["duplicate_distractors"], "source_index": 926, "split": "test"}

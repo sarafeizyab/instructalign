@@ -1,0 +1,32 @@
+{
+  "test": {
+    "answer_style": "concise_explanation",
+    "average_input_chars": 528.22,
+    "average_output_chars": 83.65,
+    "formatted_records": 99,
+    "input_records": 99,
+    "records_with_context": 87,
+    "split": "test",
+    "template": "alpaca"
+  },
+  "train": {
+    "answer_style": "concise_explanation",
+    "average_input_chars": 557.5,
+    "average_output_chars": 86.83,
+    "formatted_records": 100,
+    "input_records": 100,
+    "records_with_context": 93,
+    "split": "train",
+    "template": "alpaca"
+  },
+  "validation": {
+    "answer_style": "concise_explanation",
+    "average_input_chars": 484.84,
+    "average_output_chars": 81.85,
+    "formatted_records": 100,
+    "input_records": 100,
+    "records_with_context": 85,
+    "split": "validation",
+    "template": "alpaca"
+  }
+}

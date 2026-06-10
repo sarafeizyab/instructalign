@@ -1,0 +1,47 @@
+{
+  "cross_split_question_overlaps": {
+    "train__test": 0,
+    "train__validation": 0,
+    "validation__test": 0
+  },
+  "input_files": {
+    "test": "artifacts/data_pipeline_preview/sft_alpaca/test.jsonl",
+    "train": "artifacts/data_pipeline_preview/sft_alpaca/train.jsonl",
+    "validation": "artifacts/data_pipeline_preview/sft_alpaca/validation.jsonl"
+  },
+  "mode": "preserve_existing_splits",
+  "output_dir": "artifacts/data_pipeline_preview/sft_final",
+  "output_files": {
+    "test": "artifacts/data_pipeline_preview/sft_final/test.jsonl",
+    "train": "artifacts/data_pipeline_preview/sft_final/train.jsonl",
+    "validation": "artifacts/data_pipeline_preview/sft_final/validation.jsonl"
+  },
+  "seed": 42,
+  "source": "artifacts/data_pipeline_preview/sft_alpaca",
+  "split_stats": {
+    "test": {
+      "average_input_chars": 528.22,
+      "average_output_chars": 83.65,
+      "duplicate_question_count": 0,
+      "num_records": 99,
+      "records_with_context": 87,
+      "split": "test"
+    },
+    "train": {
+      "average_input_chars": 557.5,
+      "average_output_chars": 86.83,
+      "duplicate_question_count": 0,
+      "num_records": 100,
+      "records_with_context": 93,
+      "split": "train"
+    },
+    "validation": {
+      "average_input_chars": 484.84,
+      "average_output_chars": 81.85,
+      "duplicate_question_count": 0,
+      "num_records": 100,
+      "records_with_context": 85,
+      "split": "validation"
+    }
+  }
+}

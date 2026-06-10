@@ -1,0 +1,46 @@
+{
+  "aggregate": {
+    "average_answer_chars": 15.3333,
+    "average_answer_tokens": 2.3333,
+    "bertscore_f1": null,
+    "exact_match": 0.3333,
+    "hallucination_rate": 0.3333,
+    "median_answer_tokens": 3.0,
+    "num_examples": 3,
+    "refusal_rate": 0.3333,
+    "rouge_l": 0.3333,
+    "token_f1": 0.3333
+  },
+  "examples": [
+    {
+      "answer_chars": 14,
+      "answer_tokens": 1,
+      "exact_match": 1.0,
+      "hallucination_flag": false,
+      "id": "1",
+      "refusal_flag": false,
+      "rouge_l": 1.0,
+      "token_f1": 1.0
+    },
+    {
+      "answer_chars": 20,
+      "answer_tokens": 3,
+      "exact_match": 0.0,
+      "hallucination_flag": true,
+      "id": "2",
+      "refusal_flag": false,
+      "rouge_l": 0.0,
+      "token_f1": 0.0
+    },
+    {
+      "answer_chars": 12,
+      "answer_tokens": 3,
+      "exact_match": 0.0,
+      "hallucination_flag": false,
+      "id": "3",
+      "refusal_flag": true,
+      "rouge_l": 0.0,
+      "token_f1": 0.0
+    }
+  ]
+}

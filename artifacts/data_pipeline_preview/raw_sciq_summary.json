@@ -1,0 +1,183 @@
+{
+  "cross_split_question_overlaps": {
+    "train__test": 0,
+    "train__validation": 0,
+    "validation__test": 0
+  },
+  "dataset_name": "allenai/sciq",
+  "required_columns": [
+    "question",
+    "correct_answer",
+    "distractor1",
+    "distractor2",
+    "distractor3",
+    "support"
+  ],
+  "splits": {
+    "test": {
+      "average_answer_chars": 10.85,
+      "average_question_chars": 75.44,
+      "columns": [
+        "question",
+        "distractor3",
+        "distractor1",
+        "distractor2",
+        "correct_answer",
+        "support"
+      ],
+      "duplicate_question_count": 0,
+      "empty_answer_count": 0,
+      "empty_question_count": 0,
+      "empty_support_count": 13,
+      "missing_required_columns": [],
+      "name": "test",
+      "num_rows": 1000,
+      "preview": [
+        {
+          "correct_answer": "oxidants",
+          "distractors": [
+            "antioxidants",
+            "Oxygen",
+            "residues"
+          ],
+          "has_support": true,
+          "question": "Compounds that are capable of accepting electrons, such as o 2 or f2, are called what?",
+          "source_index": 0
+        },
+        {
+          "correct_answer": "clone",
+          "distractors": [
+            "adult",
+            "male",
+            "phenotype"
+          ],
+          "has_support": true,
+          "question": "What term in biotechnology means a genetically exact copy of an organism?",
+          "source_index": 1
+        },
+        {
+          "correct_answer": "backbone",
+          "distractors": [
+            "Bones",
+            "Muscles",
+            "Thumbs"
+          ],
+          "has_support": true,
+          "question": "Vertebrata are characterized by the presence of what?",
+          "source_index": 2
+        }
+      ],
+      "scanned_rows": 100
+    },
+    "train": {
+      "average_answer_chars": 11.59,
+      "average_question_chars": 82.99,
+      "columns": [
+        "question",
+        "distractor3",
+        "distractor1",
+        "distractor2",
+        "correct_answer",
+        "support"
+      ],
+      "duplicate_question_count": 0,
+      "empty_answer_count": 0,
+      "empty_question_count": 0,
+      "empty_support_count": 7,
+      "missing_required_columns": [],
+      "name": "train",
+      "num_rows": 11679,
+      "preview": [
+        {
+          "correct_answer": "mesophilic organisms",
+          "distractors": [
+            "protozoa",
+            "gymnosperms",
+            "viruses"
+          ],
+          "has_support": true,
+          "question": "What type of organism is commonly used in preparation of foods such as cheese and yogurt?",
+          "source_index": 0
+        },
+        {
+          "correct_answer": "coriolis effect",
+          "distractors": [
+            "muon effect",
+            "centrifugal effect",
+            "tropical effect"
+          ],
+          "has_support": true,
+          "question": "What phenomenon makes global winds blow northeast to southwest or the reverse in the northern hemisphere and northwest to southeast or the reverse in the southern hemisphere?",
+          "source_index": 1
+        },
+        {
+          "correct_answer": "exothermic",
+          "distractors": [
+            "unbalanced",
+            "reactive",
+            "endothermic"
+          ],
+          "has_support": true,
+          "question": "Changes from a less-ordered state to a more-ordered state (such as a liquid to a solid) are always what?",
+          "source_index": 2
+        }
+      ],
+      "scanned_rows": 100
+    },
+    "validation": {
+      "average_answer_chars": 10.82,
+      "average_question_chars": 78.7,
+      "columns": [
+        "question",
+        "distractor3",
+        "distractor1",
+        "distractor2",
+        "correct_answer",
+        "support"
+      ],
+      "duplicate_question_count": 0,
+      "empty_answer_count": 0,
+      "empty_question_count": 0,
+      "empty_support_count": 15,
+      "missing_required_columns": [],
+      "name": "validation",
+      "num_rows": 1000,
+      "preview": [
+        {
+          "correct_answer": "darwin",
+          "distractors": [
+            "Linnaeus",
+            "shaw",
+            "Scopes"
+          ],
+          "has_support": false,
+          "question": "Who proposed the theory of evolution by natural selection?",
+          "source_index": 0
+        },
+        {
+          "correct_answer": "amino",
+          "distractors": [
+            "fatty",
+            "lactic",
+            "hydrochloric"
+          ],
+          "has_support": false,
+          "question": "Each specific polypeptide has a unique linear sequence of which acids?",
+          "source_index": 1
+        },
+        {
+          "correct_answer": "nucleotides",
+          "distractors": [
+            "proteins",
+            "carotenoids",
+            "genes"
+          ],
+          "has_support": true,
+          "question": "A frameshift mutation is a deletion or insertion of one or more of what that changes the reading frame of the base sequence?",
+          "source_index": 2
+        }
+      ],
+      "scanned_rows": 100
+    }
+  }
+}

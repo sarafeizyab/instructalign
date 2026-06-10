@@ -1,0 +1,18 @@
+{
+  "adapter_path": "artifacts/models/mistral_sft_dpo_lora",
+  "base_model_name_or_path": "mistralai/Mistral-7B-Instruct-v0.3",
+  "commands": [
+    "# Merge LoRA adapter into base model",
+    "python -m serving.convert --base-model 'mistralai/Mistral-7B-Instruct-v0.3' --adapter-path 'artifacts/models/mistral_sft_dpo_lora' --merged-output-dir 'artifacts/models/merged_sft_dpo' --merge",
+    "# After cloning/building llama.cpp, rerun with:",
+    "python -m serving.convert --llama-cpp-dir /path/to/llama.cpp --adapter-path 'artifacts/models/mistral_sft_dpo_lora' --merged-output-dir 'artifacts/models/merged_sft_dpo' --gguf-output-dir 'artifacts/models/gguf' --dry-run"
+  ],
+  "dry_run": true,
+  "gguf_output_dir": "artifacts/models/gguf",
+  "merged_output_dir": "artifacts/models/merged_sft_dpo",
+  "notes": [
+    "Run SFT and DPO before merging; adapter_path must contain trained LoRA weights.",
+    "GGUF conversion requires a local llama.cpp checkout."
+  ],
+  "quantization": "Q4_K_M"
+}

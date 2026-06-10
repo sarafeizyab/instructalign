@@ -1,0 +1,28 @@
+{
+  "test": {
+    "drop_reasons": {
+      "duplicate_distractors": 1
+    },
+    "dropped_rows": 1,
+    "kept_fraction": 0.99,
+    "kept_rows": 99,
+    "split": "test",
+    "total_rows": 100
+  },
+  "train": {
+    "drop_reasons": {},
+    "dropped_rows": 0,
+    "kept_fraction": 1.0,
+    "kept_rows": 100,
+    "split": "train",
+    "total_rows": 100
+  },
+  "validation": {
+    "drop_reasons": {},
+    "dropped_rows": 0,
+    "kept_fraction": 1.0,
+    "kept_rows": 100,
+    "split": "validation",
+    "total_rows": 100
+  }
+}
